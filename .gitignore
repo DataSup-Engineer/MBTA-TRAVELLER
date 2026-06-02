@@ -1,0 +1,31 @@
+# Ignore Kiro local files
+.kiro
+
+# VS Code settings
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+ENV/
+env.bak/
+.env
+pip-wheel-metadata/
+dist/
+build/
+
+# Pytest
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Editor directories and files
+.idea/
+*.swp
+
+# Logs
+*.log
